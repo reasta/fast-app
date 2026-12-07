@@ -1,0 +1,6 @@
+.env
+/vendor/
+/backend/vendor/
+/.idea/
+/.vscode/
+.DS_Store

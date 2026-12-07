@@ -1,0 +1,37 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+        <b class="navbar-brand fw-bold" href="/">FAST</b>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNavbar">
+
+            <ul class="navbar-nav me-auto">
+                <li class="nav-item" data-auth-only hidden>
+                    <a class="nav-link" href="/a">Page A</a>
+                </li>
+                <li class="nav-item" data-auth-only hidden>
+                    <a class="nav-link" href="/b">Page B</a>
+                </li>
+                <li class="nav-item" data-admin-only hidden>
+                    <a class="nav-link" href="/admin/users">Users</a>
+                </li>
+                <li class="nav-item" data-admin-only hidden>
+                    <a class="nav-link" href="/admin/statistics">Statistics</a>
+                </li>
+                <li class="nav-item" data-admin-only hidden>
+                    <a class="nav-link" href="/admin/reports">Reports</a>
+                </li>
+            </ul>
+
+            <div class="d-flex align-items-center gap-3">
+                <a href="/" class="nav-link text-light" data-guest-only>Login</a>
+                <a href="/register" class="nav-link text-light" data-guest-only>Register</a>
+                <span class="text-light" data-auth-only hidden data-user-email></span>
+                <button class="btn btn-outline-light btn-sm" data-auth-only data-action="logout" hidden>Logout</button>
+            </div>
+
+        </div>
+    </div>
+</nav>
