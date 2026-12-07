@@ -133,6 +133,14 @@ The exact port may depend on the Docker Compose configuration.
 
 You can now log in using the admin credentials configured in `.env`.
 
+### 8. Run tests
+
+Run the complete suite:
+
+```bash
+docker compose exec backend vendor/bin/phpunit tests
+```
+
 ## Database
 
 The application uses MySQL 8.4.
@@ -233,6 +241,7 @@ fast-app/
 │   │   ├── Repositories/
 │   │   ├── Routes/
 │   │   └── Services/
+│   ├── tests/
 │   ├── database/
 │   │   ├── migrations/
 │   │   └── seeds/
